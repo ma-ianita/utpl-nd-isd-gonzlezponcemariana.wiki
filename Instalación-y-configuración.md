@@ -28,3 +28,5 @@ Configure el aplicativo en el servidor de DNS.
 
 Listo! Su aplicativo esta listo para usarse.
 
+[Home](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki)
+[Anterior](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki/Requisitos)
