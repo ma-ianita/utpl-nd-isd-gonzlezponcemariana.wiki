@@ -1,3 +1,6 @@
+[Home](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki)
+[Anterior](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki/Requisitos)
+
 ## `3. Requisitos de sistema`
 Para la instalación del aplicativo se requiere:
 ### `3.1. Infraestructura de hardware`
