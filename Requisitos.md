@@ -34,4 +34,4 @@ Los formatos permitidos son:
 
 El aplicativo es web.
 
-[Home](/home)
+[Home](/wiki)
