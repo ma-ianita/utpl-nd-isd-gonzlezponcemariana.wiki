@@ -34,4 +34,4 @@ Los formatos permitidos son:
 
 El aplicativo es web.
 
-[Home](/wiki)
+[Home](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki)
