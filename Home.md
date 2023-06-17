@@ -1,5 +1,5 @@
-# Proyecto académico final
-## Proyecto: Implementación de aplicativo para la captura de datos de graduados
+# Proyecto
+## Aplicativo para la captura de datos de graduados
 ### Descripción
 El presente proyecto tiene como objetivo implementar un aplicativo para la captura de datos de graduados relacionados con:
 * Información personal
@@ -11,6 +11,7 @@ El presente proyecto tiene como objetivo implementar un aplicativo para la captu
 * Aspiraciones
 * Hobbies
 * Información de redes sociales
+`Estos datos serán usados para plantear un modelo de fidelización de graduados.`
 
 ### 1. Requerimientos funcionales
 
@@ -19,5 +20,3 @@ El presente proyecto tiene como objetivo implementar un aplicativo para la captu
 ### 3. Involucrados
 
 ### 4. Usuarios
-
-
