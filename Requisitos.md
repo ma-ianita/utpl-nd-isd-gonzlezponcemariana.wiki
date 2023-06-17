@@ -34,4 +34,5 @@ Los formatos permitidos son:
 
 El aplicativo es web.
 
-[Home](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki)
+[Home ](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki)
+[Siguiente](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki/Instalaci%C3%B3n-y-configuraci%C3%B3n)
