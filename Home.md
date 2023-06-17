@@ -7,9 +7,9 @@ El presente proyecto tiene como objetivo implementar un aplicativo para la captu
 * Información de contacto
 * Información académica
 * Información laboral
-* Información de intereses
-* Información de aspiraciones
-* Información de hobbies
+* Intereses
+* Aspiraciones
+* Hobbies
 * Información de redes sociales
 
 ### 1. Requerimientos funcionales
