@@ -20,3 +20,5 @@ En esta wiki se describe una perspectiva general de la aplicación.
 
 ### `Audiencia`
 La documentación generada está dirigida a al usuario final y demás interesados en conocer el aplicativo.
+
+[Siguiente](https://github.com/ma-ianita/utpl-nd-isd-gonzlezponcemariana/wiki/Requisitos)
