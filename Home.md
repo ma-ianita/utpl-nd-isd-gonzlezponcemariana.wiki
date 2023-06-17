@@ -1,6 +1,8 @@
-# Proyecto
-## Aplicativo para la captura de datos de graduados
-### Descripción
+
+# `Proyecto`
+## `Aplicativo para la captura de datos de graduados`
+
+### `Descripción`
 El presente proyecto tiene como objetivo implementar un aplicativo para la captura de datos de graduados relacionados con:
 * Información personal
 * Información demográfica
@@ -11,12 +13,10 @@ El presente proyecto tiene como objetivo implementar un aplicativo para la captu
 * Aspiraciones
 * Hobbies
 * Información de redes sociales
-`Estos datos serán usados para plantear un modelo de fidelización de graduados.`
 
-### 1. Requerimientos funcionales
+### `Propósito y objetivo`
+El aplicativo de Captura de datos de graduados será usado para plantear un modelo de fidelización de graduados.
+En esta wiki se describe una perspectiva general de la aplicación.
 
-### 2. Requerimientos no funcionales
-
-### 3. Involucrados
-
-### 4. Usuarios
+### `Audiencia`
+La documentación generada está dirigida a al usuario final y demás interesados en conocer el aplicativo.
